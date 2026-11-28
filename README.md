@@ -8,7 +8,9 @@
 
 ## Deep Rohit — AI Engineer & Researcher
 
-AI/ML Engineer with **1.5+ years** building enterprise-grade systems across Generative AI, Computer Vision, and NLP. Published researcher with **4 papers (Springer & IEEE)** specializing in Graph Attention Networks, CNNs, and Transfer Learning. I architect full-stack AI platforms owning the complete lifecycle — from research and POC to MVP and production.
+## Deep Rohit, AI Engineer
+
+AI Engineer with **2+ years** of experience building and deploying LLM and agentic AI systems, with depth in **RAG, LangChain/LangGraph, MCP tool-calling, multi-agent orchestration and LLM APIs**, backed by full-stack product engineering (Python, TypeScript, Node.js, React, PostgreSQL). Currently building AI platforms at **Evently**. Published researcher with **4 peer-reviewed papers** (Springer, IEEE) in graph neural networks, deep learning and computer vision.
 
 ---
 
